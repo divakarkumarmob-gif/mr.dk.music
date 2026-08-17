@@ -116,7 +116,6 @@
 
 - **changelog:** Add changelog hyperlink ([6b22a7c](https://github.com/sumitkolhe/jiosaavn-api/commit/6b22a7c))
 
-### ❤️ Contributors
+### ❤️ Contributorss
 
 - Sumit Kolhe ([@sumitkolhe](http://github.com/sumitkolhe))
-
